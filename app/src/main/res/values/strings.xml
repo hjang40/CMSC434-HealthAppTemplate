@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Phase2_1</string>
+    <string name="title_exercise">Exercise</string>
+    <string name="title_nutri">Nutrition</string>
+    <string name="title_userinfo">Info</string>
+    <string name="title_workout">Workouts</string>
+    <string name="title_profile">Profile</string>
+</resources>
